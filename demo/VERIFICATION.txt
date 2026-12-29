@@ -1,0 +1,10 @@
+Local acceptance | 2026-12-29 | synthetic data only
+
+22 Python unittest cases passed, including three tests of the optional, read-only, commit-pinned GitHub connector contract (including 100 seeded comparisons with independently enumerated truth tables).
+5 scenario-click decisions/receipt exports and active states passed a Node DOM-contract replay.
+The local HTTP service returned its synthetic receipt and page; /box, /runtime.py, /private.sqlite and an unknown receipt each returned 404.
+Real CLI subprocesses: local(CLEAR) -> overwrite the draft -> local(HOLD, x=3) -> recover(CLEAR snapshot). Recovered bytes matched the original approved draft exactly; see acceptance.json.
+Demo film: 22.5 s H.264 1224 x 720, silent; four decoded frames inspected. Subsequent real Google Chrome for Testing headless run verified all five interactive scenario controls through the local HTTP service, and a 393px mobile offline viewport. Decisions and visible witness/explanation matched, no JS error or horizontal overflow; desktop and mobile screenshots inspected.
+Not tested: real Fly account, scope grant, live Box gateway, public URL, payment eligibility or competition submission.
+
+V3 follow-up: 34 unittest cases pass; 124/124 independent SymPy solution-set comparisons agree (37 CLEAR, 87 HOLD). 120 real positive-multiplier and 100 grid diagnostics. Chrome 159 checked 7 scenes, exact-root details and 393px offline mobile view; no JS exceptions or overflow. Reference anchoring tested. No real external connector/deployment.

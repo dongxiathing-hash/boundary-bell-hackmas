@@ -1,0 +1,147 @@
+{
+  "format": "boundary-bell/1",
+  "reference_sha256": "f91e3f52f7d16383fc45f6e325d1d05585e048a33811f9cb84399b7fccc4904a",
+  "draft_sha256": "3eac7d17369997c427f6a8fc7e5191267a2632142711eca7708f16d44741b902",
+  "status": "HOLD",
+  "checks": 9,
+  "questions": [
+    {
+      "id": "Frostline",
+      "status": "HOLD",
+      "tags": [
+        "truth value changed on the real interval"
+      ],
+      "checks": 9,
+      "changed_values": null,
+      "witness": {
+        "x": "the unique root of x^2-2 = 0 in (-3/2, 0)",
+        "kind": "algebraic",
+        "root_coefficients_ascending": [
+          -2,
+          0,
+          1
+        ],
+        "isolating_interval": [
+          "-3/2",
+          "0"
+        ],
+        "before": false,
+        "after": true
+      },
+      "domain_kind": "real",
+      "before": "x^2 < 2",
+      "after": "x^2 <= 2",
+      "domain_before": [
+        "-3",
+        "3"
+      ],
+      "domain_after": [
+        "-3",
+        "3"
+      ],
+      "witnesses": [
+        {
+          "x": "the unique root of x^2-2 = 0 in (-3/2, 0)",
+          "kind": "algebraic",
+          "root_coefficients_ascending": [
+            -2,
+            0,
+            1
+          ],
+          "isolating_interval": [
+            "-3/2",
+            "0"
+          ],
+          "before": false,
+          "after": true
+        },
+        {
+          "x": "the unique root of x^2-2 = 0 in (0, 3/2)",
+          "kind": "algebraic",
+          "root_coefficients_ascending": [
+            -2,
+            0,
+            1
+          ],
+          "isolating_interval": [
+            "0",
+            "3/2"
+          ],
+          "before": false,
+          "after": true
+        }
+      ],
+      "certificate": {
+        "method": "squarefree-LCM Sturm isolation",
+        "partition_coefficients_ascending": [
+          -2,
+          0,
+          1
+        ],
+        "rational_samples": [
+          "-3",
+          "-9/4",
+          "-3/2",
+          "0",
+          "3/2",
+          "9/4",
+          "3"
+        ],
+        "interior_roots": [
+          {
+            "isolation": [
+              "-3/2",
+              "0"
+            ],
+            "root_count": 1,
+            "before": false,
+            "after": true,
+            "witness": {
+              "x": "the unique root of x^2-2 = 0 in (-3/2, 0)",
+              "kind": "algebraic",
+              "root_coefficients_ascending": [
+                -2,
+                0,
+                1
+              ],
+              "isolating_interval": [
+                "-3/2",
+                "0"
+              ],
+              "before": false,
+              "after": true
+            }
+          },
+          {
+            "isolation": [
+              "0",
+              "3/2"
+            ],
+            "root_count": 1,
+            "before": false,
+            "after": true,
+            "witness": {
+              "x": "the unique root of x^2-2 = 0 in (0, 3/2)",
+              "kind": "algebraic",
+              "root_coefficients_ascending": [
+                -2,
+                0,
+                1
+              ],
+              "isolating_interval": [
+                "0",
+                "3/2"
+              ],
+              "before": false,
+              "after": true
+            }
+          }
+        ],
+        "real_interval": [
+          "-3",
+          "3"
+        ]
+      }
+    }
+  ]
+}

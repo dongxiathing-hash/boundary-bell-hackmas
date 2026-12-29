@@ -1,0 +1,16 @@
+{
+  "fixture_only": true,
+  "event": "OFFLINE_ACCEPTANCE",
+  "clear_receipt": "10154a4e8988bb2ee572c5143d42c413367d55efca11536a7018f9e811abe25b",
+  "hold_receipt": "5978e06f5174ca21f8bbf0aecc127d2c598b14ce63069585713108cb324feff4",
+  "hold_kept": "10154a4e8988bb2ee572c5143d42c413367d55efca11536a7018f9e811abe25b",
+  "smallest_witness": {
+    "x": 3,
+    "before": false,
+    "after": true
+  },
+  "recovered_sha256": "a711ce8798d5c482720cf3f0951b4d312588d9be2cfdcc114160bdb4cafd2d87",
+  "recovered_bytes": 264,
+  "matches_original_approved_bytes": true,
+  "external_calls": 0
+}

@@ -1,0 +1,9 @@
+{
+  "tested": 124,
+  "oracle_resolved": 124,
+  "match": 124,
+  "clear": 37,
+  "hold": 87,
+  "mismatches": [],
+  "runtime_seconds": 33.534
+}

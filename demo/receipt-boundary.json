@@ -1,0 +1,87 @@
+{
+  "format": "boundary-bell/1",
+  "reference_sha256": "1ecc5d7d7fb9242ad2ffadff21f2af1ea8cc7f761a5692366c0f6011f8728625",
+  "draft_sha256": "d8cf4a3241341ec22753d9e98e800501c04debcfa202b44b785d8678c68a3dad",
+  "status": "HOLD",
+  "checks": 33,
+  "questions": [
+    {
+      "id": "Snowline",
+      "status": "HOLD",
+      "tags": [
+        "membership or truth value changed"
+      ],
+      "checks": 13,
+      "changed_values": 2,
+      "witness": {
+        "x": 3,
+        "before": false,
+        "after": true
+      },
+      "before": "x^2 < 9",
+      "after": "x^2 <= 9",
+      "domain_before": [
+        -6,
+        6
+      ],
+      "domain_after": [
+        -6,
+        6
+      ],
+      "witnesses": [
+        {
+          "x": 3,
+          "before": false,
+          "after": true
+        },
+        {
+          "x": -3,
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": "Postage",
+      "status": "CLEAR",
+      "tags": [
+        "same truth table on the entire declared domain"
+      ],
+      "checks": 11,
+      "changed_values": 0,
+      "witness": null,
+      "before": "2*x + 2 <= 10",
+      "after": "2*x + 2 <= 10",
+      "domain_before": [
+        0,
+        10
+      ],
+      "domain_after": [
+        0,
+        10
+      ],
+      "witnesses": []
+    },
+    {
+      "id": "Thermostat",
+      "status": "CLEAR",
+      "tags": [
+        "same truth table on the entire declared domain"
+      ],
+      "checks": 9,
+      "changed_values": 0,
+      "witness": null,
+      "before": "abs(x - 1) <= 2",
+      "after": "abs(x - 1) <= 2",
+      "domain_before": [
+        -4,
+        4
+      ],
+      "domain_after": [
+        -4,
+        4
+      ],
+      "witnesses": []
+    }
+  ]
+}
