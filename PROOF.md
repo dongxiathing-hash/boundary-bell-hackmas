@@ -1,0 +1,22 @@
+# Why a proof, not a dense sample
+
+Boundary Bell v3 has two separate contracts.
+
+**Finite integer contract.** Both inputs declare inclusive integer bounds. The evaluator uses exact rational arithmetic. It checks all allowed inputs, in deterministic order of absolute value, then positive before negative on ties. A disagreement returns the first witness in that order. This is exhaustive for the declared integer sets, not a real proof.
+
+**Bounded real contract (new).** A question declares a single variable and the same closed interval in both files, with rational endpoints. It expresses at most four chained comparisons of rational-coefficient *polynomials* in x. Only divisions by nonzero constants are admitted. Unsupported syntax, changed domain, changed wording, malformed or overly complex data are held for review. A HOLD is not always proof of unequal mathematics; it can mean unsupported or uncertain.
+
+Let the admitted comparison functions be polynomials p_i, obtained by subtracting each right side from its left side. Their truth depends only on their signs. The nonconstant p_i's square-free least common multiple Q has exactly the union of their real-root sets. Zero/constant polynomials are handled directly. Removing the factors Q(a)=0 and Q(b)=0 makes every endpoint usable in Sturm's open-interval counts. Split by rational points where the residual Q is nonzero. Sturm's sign-variation difference counts exactly the number of roots in each open interval; continue until every root is isolated in its own strictly interior rational interval. Repeated roots have already been removed from Q. The finite bounds on degree, coefficients and isolation steps turn difficult instances into HOLD, never a guessed CLEAR.
+
+Every admitted polynomial has **constant sign** on any open cell between adjacent roots of Q. Evaluate at a rational representative of each cell, and also the closed interval endpoints. The isolated root itself must not be skipped. For an isolated root α, the sign of p_i(α) is zero precisely when gcd(p_i,Q) has a root in the isolating interval. Otherwise continuity and absence of p_i roots throughout that interval make its sign the sign at an interval boundary. The reference and draft predicates are thus compared on every open sign cell *and* every root. If they agree and no prose/domain/parse issue exists, they agree at **every real point** in the interval. If a root alone differs, return a minimal-degree available defining polynomial and exact rational isolating interval, not an approximation. No claim of a “smallest real” is made.
+
+Example: x²&lt;2 to x²≤2 passes every integer check, but not the real check on [-3,3]. The exact certificate isolates a root of x²−2 in (-3/2,0) and another in (0,3/2). At either root the original predicate is false and the proposed predicate is true. This is a certificate of the two endpoint-only differences, not floating-point sampling.
+
+### Verification and release scope
+- Reference fixture and draft must both be UTF-8 structured question cards. We do not parse arbitrary natural-language statements or PDF images as math.
+- Integer and real rules are deliberately different. Real polynomials have maximum degree six per expression and square-free union degree fourteen; coefficient/recursion caps guard worst cases. No variable denominators, irrational literal coefficients, trigonometry, piecewise, or arbitrary function calls on real inputs. Wording and declared domains are checked separately.
+- New runtime watchdog anchors teacher-approved reference independently: full immutable SHA in a GitHub commit; exact reference file digest for Box. Multi-cycle watchers require that anchor. Changing both reference and draft to the same incorrect text does not silently bless the draft under the originally pinned reference.
+- Public demo is a bounded, read-only fixture replay, not an unauthenticated workbench or proxy to live files. CLI processing, receipts and accepted worksheet bytes remain private.
+- No runtime model use, paid API or external key. This is a mathematically explainable rule-based agent. Do not call it an LLM-powered reasoning system.
+
+The independent oracle in `verify_real_oracle.py` uses SymPy only as a developer/test dependency, not for agent execution, to construct the reference and draft solution sets separately and test whether their symmetric difference is empty. The public proof is the sign-cell theorem above; cross-validation supports the implementation, not a substitute for the theorem.
