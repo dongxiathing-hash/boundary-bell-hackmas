@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,random,time
+import os,json,random,time
 import sympy as S
 from core import compare
 x=S.symbols("x",real=True)
@@ -30,4 +30,4 @@ for idx,(a,b,l,r) in enumerate(cases):
  stats["clear"]+=int(actual=="CLEAR");stats["hold"]+=int(actual=="HOLD")
 stats["runtime_seconds"]=round(time.monotonic()-start,3)
 assert not stats["mismatches"] and stats["oracle_resolved"]==len(cases),stats
-Path("demo/independent-real-oracle.json").write_text(json.dumps(stats,indent=2)+"\n");print(stats)
+Path(os.environ.get("BOUNDARY_ORACLE_OUTPUT","oracle-recheck.json")).write_text(json.dumps(stats,indent=2)+"\n");print(stats)

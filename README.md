@@ -17,7 +17,7 @@ The first returns an exact algebraic-root certificate for a missed inequality en
 For unattended checks, V3 requires a teacher-approved trusted reference anchor: a full GitHub commit or a Box file SHA-256. See the deployment guides. The anchor is independent of changes to the draft. Never let a mutable source branch silently redefine your reference.
 
 ## Run it in two minutes
-Python 3.10+; standard library only, no installation.
+Python 3.10+; the agent and its 34-unit-test suite require only the standard library. The optional developer-only browser and SymPy oracle checks have separate local dependencies.
 
     python3 -m unittest -v
     python3 agent.py demo boundary
@@ -61,3 +61,6 @@ See [DEPLOY.md](DEPLOY.md) for the operator checklist. Only the Box OAuth gatewa
 - `web.py`, `scenes.py`: the web print desk, fixture generator.
 - `test_agent.py`: result, policy, CLI, connector-contract and deterministic property checks.
 - `examples/`, `demo/`: original input pairs and derived outputs. No real external account content.
+
+### Optional developer rechecks
+The 34 Python tests above run without external Python packages. If installed independently: `node test_web.cjs` checks the static demo controls; `python3 verify_real_oracle.py` uses SymPy as an independent oracle and writes `oracle-recheck.json` (or a chosen path); `python3 test_browser_local.py --chrome /path/to/chrome-headless-shell` uses Playwright and Chrome and writes only temporary screenshots unless `--out` is provided. No model or network calls are involved. Replays are local evidence, not live Fly deployment.

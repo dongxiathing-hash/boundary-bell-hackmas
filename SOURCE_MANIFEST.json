@@ -3,7 +3,7 @@
   "DEPLOY.md": "8bbe2abfd82f1acc7557602817aef5d31bf0a714d7cba3d7de6be0ce990fde5e",
   "GITHUB_ALTERNATIVE.md": "79e458c32c96343ce47d57c660353b84d8ac69eb4d6fbf414cda0f86bb97719c",
   "PROOF.md": "a25bfbeeb1e3a7f92ca442abb0608a77bbc2407470a5500641623e21c8c5bd72",
-  "README.md": "fa7d01b686832ef7ef38fa8c3c9696a133e9fd71b6a760bc776097b74d396268",
+  "README.md": "1d8b6ed83b8f0d55f5759756722b23a1dcdf95dd2a9e9dad61e52e3adafff8e6",
   "agent.py": "ecbe84dbe15191bb6e5cfea7e0b28cbfbe29763e73d27d6f7090099ee4be707c",
   "core.py": "6f766592b61121613aa933a61d1716d31a6cc93f5d8bf0f366b365f4a0a5681e",
   "demo/BoundaryBell-demo.mp4": "3b1aa9b0cfd9e106a47d46ff8d79a0cb406e1ddd575938d0f17fe1df97f8f83d",
@@ -33,10 +33,10 @@
   "runtime.py": "0d7dbbad7c4c515382db45247c7563c73ba763dbb0244f6300cbac63452ab5bc",
   "scenes.py": "5f633f01fdb49b2a4d83ea925b55dea827f5347992980449a5b7bcf6f0114de8",
   "test_agent.py": "4d35f172cbdd9ffd510f2a682ae1f02264f182f4483f70b96e98d8f031530c18",
-  "test_browser_local.py": "ce77bf1feb4a26887839e81dd141e1f8e3f67475a05a565b20fdbf8e9c2194e7",
+  "test_browser_local.py": "9d27b198cd8372357ffb948acc0bc8c7a93c3dbb869d498a45014f9871b96170",
   "test_github.py": "70eb0f6740ac8384767f7c4c55c6af3e09d6fda6b7c28f96e290340406ac2f2d",
   "test_real.py": "e0963f32cf9c2a446c165f75aa0ba3a6e208cba8de70ba9109e2f1ecbf94f3ea",
   "test_web.cjs": "03eb87e6c8f2f1d45100a85f90477cd8682ef663483271015308336b7e2eca24",
-  "verify_real_oracle.py": "adddf358a647a6630a5c5b8ec50f537983b129e67c11b1eb5ea389c811da2606",
+  "verify_real_oracle.py": "b35b09c8959ffa75d272e776a58fa1529036de21d30fe7fc4beba35c0d43574c",
   "web.py": "9678996ba8374375d98132edbf13021a6fed86d68b84037dca06f8f7ffc342eb"
 }
