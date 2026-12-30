@@ -1,7 +1,7 @@
 ## Snowline
 Does the score x unlock a snowflake badge?
 Domain: integers -6..6
-If: x^2 < 9
+If: x^2 <= 9
 
 ## Postage
 Is x an eligible parcel weight slot?
