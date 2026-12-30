@@ -1,0 +1,25 @@
+{
+  "mode": "anonymous-public-git-replay-not-fly",
+  "run_at_utc": "2026-12-30T04:27:22+00:00",
+  "repository": "dongxiathing-hash/boundary-bell-hackmas",
+  "same_draft_path": "examples/draft-rewrite.md",
+  "teacher_reference_commit": "0bfcea75e8fb83dfab0a68c7243c12c10fb646cc",
+  "accepted_commit": "c721452b14d6c092812474bdd4140c140de4e3c8",
+  "rejected_commit": "cf482235e2eee62cbd3b337260aa13b1231c42a9",
+  "single_change": "inserted one equality sign",
+  "first_verdict": "CLEAR",
+  "second_verdict": "HOLD",
+  "counterexample": {
+    "x": 3,
+    "before": false,
+    "after": true
+  },
+  "approved_bytes": 264,
+  "proposed_bytes": 265,
+  "approved_sha256": "a711ce8798d5c482720cf3f0951b4d312588d9be2cfdcc114160bdb4cafd2d87",
+  "proposed_sha256": "50a212ac5df5d04a4d37db3fd428e69721a43b834ea3e0930c3c6394496e3db3",
+  "restored_sha256": "a711ce8798d5c482720cf3f0951b4d312588d9be2cfdcc114160bdb4cafd2d87",
+  "restored_equals_first_approved_bytes": true,
+  "restored_is_rejected_proposal": false,
+  "duplicate_hold_deduplicated": true
+}
