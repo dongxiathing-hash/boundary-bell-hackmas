@@ -5,6 +5,14 @@ Someone copies `x² < 9` as `x² ≤ 9`. Both versions look plausible. Boundary 
 
 [Open the offline, self-contained demo](demo/preview.html). [One real, reproducible fixture receipt](demo/receipt-boundary.json). No student data, API keys, third-party model or AI inference at runtime. All exercises are synthetic originals written for this entry.
 
+## Live Fly Sprite: what was actually run
+
+[Watch the short demo](https://dongxiathing-hash.github.io/boundary-bell-hackmas/sprite-rehearsal-demo.mp4) · [See the two observed results](sprite-rehearsal-results.json) · [Reproduce the run](FLY-REHEARSAL.md).
+
+On 31 December 2026 the same small Python program actually ran twice on a Fly Sprite. A **read-only Fly Machines connector** checked for visible apps before each synthetic worksheet rehearsal; both requests returned an empty scoped view. An equivalent rewrite was ready to rehearse (exit 0). The edit from `x² < 9` to `x² ≤ 9` was held (exit 2): at **x = 3**, false became true. The agent neither sent a worksheet nor changed a Fly resource in either run. An empty connector view is **not** proof that an entire production fleet is empty. This is a rehearsal, not permission to print.
+
+The [single-file release](boundary-bell-rehearsal.pyz) was hash-checked on the Sprite. No Box, GitHub connector, student-data access or paid model API was used for these two runs. The demo ends with a readable rendering of the recorded receipt; it is not footage of a teacher or a classroom.
+
 ## Version 3 — exact bounded real intervals
 
 The earlier integer engine remains unchanged in scope. V3 also accepts `Domain: reals -3..3` (rational endpoints such as `-1/3..4`). For real polynomials, CLEAR means complete sign-cell equivalence, not dense sampling. See [the mathematical argument and limits](PROOF.md).
@@ -17,7 +25,7 @@ The first returns an exact algebraic-root certificate for a missed inequality en
 For unattended checks, V3 requires a teacher-approved trusted reference anchor: a full GitHub commit or a Box file SHA-256. See the deployment guides. The anchor is independent of changes to the draft. Never let a mutable source branch silently redefine your reference.
 
 ## Run it in two minutes
-Python 3.10+; the agent and its 34-unit-test suite require only the standard library. The optional developer-only browser and SymPy oracle checks have separate local dependencies.
+Python 3.10+; the agent and its 42-unit-test suite require only the standard library. The optional developer-only browser and SymPy oracle checks have separate local dependencies.
 
     python3 -m unittest -v
     python3 agent.py demo boundary
@@ -28,7 +36,7 @@ Python 3.10+; the agent and its 34-unit-test suite require only the standard lib
 
 The fourth command exits **2 intentionally**, meaning HOLD. Open http://127.0.0.1:8080 to replay any of seven cases. Or open `demo/preview.html` directly without a network connection. Each card comes from the same checker as the real worker. It does **not** assert that the Sprite or Box has been connected. `demo/receipt-boundary.json` lists the two witnesses +3 and −3; 33 integer/question pairs were checked.
 
-## What the agent does
+## How the optional Box worksheet workflow works
 1. Reads **two pinned Box files**: the trusted teacher's reference and the proposed revision. Versions are checked both before and after both downloads. A missing/revoked connector, changing version, malformed file or unsupported expression cannot yield CLEAR.
 2. Compares question IDs, normalized whitespace-only prose, declared domains, and exact rational comparison results over every integer in each declared finite domain. A changed domain or prose goes to human review even if its arithmetic still passes. Questions may move; missing or extra IDs never silently pass.
 3. Writes a content-addressed decision receipt to **private SQLite on the Sprite**. For a CLEAR decision, it saves the exact accepted UTF-8 draft bytes in the same transaction; `recover` rechecks their hash and writes a new file without overwriting an existing one. This works even when you can no longer access a paid cloud version-history feature. Treat the database as a private copy of the worksheet. Only CLEAR can advance that packet's last-printable pointer. HOLD leaves it untouched. Repeated identical reads do not accumulate duplicate receipts. Exit 3 means no current decision; **do not print a new draft on the strength of an old receipt**. The CLI is a preflight gate, not a physical printer controller.
@@ -63,4 +71,4 @@ See [DEPLOY.md](DEPLOY.md) for the operator checklist. Only the Box OAuth gatewa
 - `examples/`, `demo/`: original input pairs and derived outputs. No real external account content.
 
 ### Optional developer rechecks
-The 34 Python tests above run without external Python packages. If installed independently: `node test_web.cjs` checks the static demo controls; `python3 verify_real_oracle.py` uses SymPy as an independent oracle and writes `oracle-recheck.json` (or a chosen path); `python3 test_browser_local.py --chrome /path/to/chrome-headless-shell` uses Playwright and Chrome and writes only temporary screenshots unless `--out` is provided. No model or network calls are involved. Replays are local evidence, not live Fly deployment.
+The 42 Python tests above run without external Python packages. If installed independently: `node test_web.cjs` checks the static demo controls; `python3 verify_real_oracle.py` uses SymPy as an independent oracle and writes `oracle-recheck.json` (or a chosen path); `python3 test_browser_local.py --chrome /path/to/chrome-headless-shell` uses Playwright and Chrome and writes only temporary screenshots unless `--out` is provided. No model or network calls are involved. Replays are local evidence, not live Fly deployment.

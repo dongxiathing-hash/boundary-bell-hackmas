@@ -1,0 +1,46 @@
+{
+  "schema": "boundary-bell/public-observation-v1",
+  "observed_at_utc": "2026-12-31T07:07:02Z",
+  "source": "Two executions on a Fly Sprite; original synthetic worksheets with a live, read-only Fly Machines connector.",
+  "artifact": {
+    "release": "boundary-bell-rehearsal.pyz",
+    "bytes": 10206,
+    "sha256": "24a914d74dba1242f956c491c6483f007cecc5c8ff2e8684e92dfa77dfff4a36",
+    "hash_checked_on_sprite": true
+  },
+  "inventory_observation_limit": "An empty view means no apps were visible in that scoped snapshot. This is not a production safety guarantee or a real print approval.",
+  "cases": [
+    {
+      "scene": "rewrite",
+      "observed_at_utc": "2026-12-31T07:06:59+00:00",
+      "worksheet": "CLEAR",
+      "connector_observation": "EMPTY_VIEW",
+      "disposition": "REHEARSAL_READY",
+      "remote_exit_code": 0,
+      "external_mutations": 0,
+      "documents_printed_or_sent": false
+    },
+    {
+      "scene": "boundary",
+      "observed_at_utc": "2026-12-31T07:07:02+00:00",
+      "worksheet": "HOLD",
+      "connector_observation": "EMPTY_VIEW",
+      "disposition": "HOLD",
+      "remote_exit_code": 2,
+      "external_mutations": 0,
+      "documents_printed_or_sent": false,
+      "witnesses": [
+        {
+          "x": 3,
+          "before": false,
+          "after": true
+        },
+        {
+          "x": -3,
+          "before": false,
+          "after": true
+        }
+      ]
+    }
+  ]
+}
